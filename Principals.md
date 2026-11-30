@@ -1,6 +1,6 @@
 # Principal · Make one school plan
 
-**Independent example for practice.** The district provides official goals, forms, and decisions.
+**Independent community guide. This project has no affiliation with Dallas Center–Grimes Community School District.** Practice records are fictional. Use GitHub Issues for feedback on this guide.
 
 [Start the science practice](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#try-the-same-steps-with-science). Use the staff handoff to check class materials and set a makeup time. Copy the handoff form before opening the filled records.
 

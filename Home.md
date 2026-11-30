@@ -1,6 +1,6 @@
 # Set your 2027–28 school goals
 
-**Independent example for practice. Official district documents and decisions are available from the district.**
+**Independent community guide. This project has no affiliation with Dallas Center–Grimes Community School District.** Practice records are fictional. Use GitHub Issues for feedback on this guide.
 
 ## Pick a practice example
 
