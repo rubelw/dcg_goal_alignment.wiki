@@ -8,6 +8,8 @@
 
 [Follow a fictional SIAC recommendation](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#audit-the-committee-recommendation-trail). See what staff changed, what the Board decided and what still needs follow-up.
 
+[Copy a Board packet draft](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#copy-a-board-packet-draft) from the fictional tracker, then paste it into your packet for review.
+
 [Try the fictional goal tracker](https://github.com/rubelw/dcg_goal_alignment/tree/main/analysis/examples/goal-tracker). Follow a goal from the Board to the classroom and back. **Apply update** runs checks on screen. **Save practice record** makes a file to hand off.
 
 [Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#school-board).
