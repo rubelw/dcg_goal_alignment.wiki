@@ -8,6 +8,8 @@
 
 [Compare levy options and record the vote](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#compare-levy-options-and-record-the-vote). Follow the fictional April decision and see what Finance brought back in November.
 
+[Close the April finance assignment](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#close-the-april-finance-assignment). See how to record the report and keep the prior votes in the tracker.
+
 [See the fictional 2051 vision and annual goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md#what-each-role-does-in-202728).
 
 **Your job:** Turn the Board’s goal into work schools can do. Give schools support and show the Board what changed.
