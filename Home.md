@@ -2,6 +2,12 @@
 
 **Independent example for practice. Official district documents and decisions are available from the district.**
 
+## Pick a practice example
+
+- [Follow a reading goal to the classroom](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#put-the-june-reading-decision-to-work-in-october). See who helps teachers and what the Board sees.
+- [Find a missing science count](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#find-a-missing-science-count). Check a report before sharing it.
+- [Record a levy vote and follow-up](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#compare-levy-options-and-record-the-vote). Save the vote and see who brings the next report.
+
 [See which district staff help with school goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/district-staff-roles.md) · [Follow the fictional staff handoffs](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/prompt-walkthroughs.md#reading--district-staff-handoffs)
 
 **[Quick start with Codex or Gemini](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/quick-start-no-git.md).** Try a school goal without Git.
