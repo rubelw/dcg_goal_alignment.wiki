@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [School Board](School-Board)
+- [Board Goal Examples](Board-Goal-Examples)
 - [Superintendent](Superintendent)
 - [Principals](Principals)
 - [Teachers](Teachers)

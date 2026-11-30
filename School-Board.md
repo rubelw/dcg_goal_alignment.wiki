@@ -22,6 +22,22 @@
 
 [Copy the goal record](Goal-Records) · [See the superintendent’s next step](Superintendent#worked-example--reading) · [Check Iowa and district review rules](Rules-and-Guidance)
 
-[Canonical guide in the project repository](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board.md)
+## Try a goal in another subject
 
-[Official district School Board page](https://dcgschools.com/school-board/)
+**Fictional practice.** Use these examples to ask for a starting number, a June target, and a winter check. In a real meeting, ask staff to verify the measure and who it counts.
+
+| Area | Example result the Board could ask for |
+| --- | --- |
+| Reading and writing | More third graders read at the agreed level. |
+| Math | More seventh graders explain why a solution works. |
+| Science | More eighth graders use data to support an answer. |
+| Social studies and civics | More high school students use sources to explain how a public decision is made. |
+| Skills for life and work | More students can make a budget, check a source, or show a work skill. |
+| Career and technical education | More students show a skill on a pathway project. |
+| English language and alternate standards | Ask staff to show progress using the standards that apply and report results in groups safe to share. |
+
+**When one teacher teaches a course:** The Board can ask whether students have access to world language and how the district supports the course. The principal and French teacher agree on a speaking goal. The principal finds an approved reviewer to help check the scoring. The Board sees safe group results and district support.
+
+[See filled goals across Iowa’s core and other required subjects](Board-Goal-Examples) · [Follow the singleton French teacher example](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/districtwide-goal-alignment/high-school-singleton-goals.md#worked-review-for-a-singleton-french-teacher)
+
+[Canonical guide in the project repository](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board.md)
