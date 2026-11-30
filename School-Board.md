@@ -2,6 +2,8 @@
 
 **Independent example for practice.** The district provides official goals, forms, and decisions.
 
+[Start the science practice](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#try-the-same-steps-with-science). Write one question about learning and one about the students who missed the task. Copy the handoff form before opening the filled records.
+
 [See the fictional 2051 vision and annual goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md#what-the-board-wants-by-2051).
 
 **Your job:** Pick the result the district should work toward. Ask the superintendent to show what changed.
