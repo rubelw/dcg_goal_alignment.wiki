@@ -6,6 +6,8 @@
 
 [Find a missing science count](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#find-a-missing-science-count). Practice checking a report before sharing it with the Board.
 
+[Compare levy options and record the vote](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#compare-levy-options-and-record-the-vote). Follow the fictional April decision and see what Finance brought back in November.
+
 [See the fictional 2051 vision and annual goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md#what-each-role-does-in-202728).
 
 **Your job:** Turn the Board’s goal into work schools can do. Give schools support and show the Board what changed.
