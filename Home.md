@@ -2,6 +2,8 @@
 
 **Independent example for practice. Official district documents and decisions are available from the district.**
 
+**[Try one goal from start to finish](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/one-goal-tutorial.md).** Follow the fictional September reading case. [Compare your work with the filled reading and science forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/tutorial-practice-records.md).
+
 Pick your role. Bring one goal to your first meeting. Leave with a plan that says who will help, what to check, and when to check again.
 
 This is a community planning guide. Confirm the district's goals, forms, and dates before using it for a formal review.
