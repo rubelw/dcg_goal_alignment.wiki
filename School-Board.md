@@ -26,6 +26,10 @@
 
 [See if reading improves in January](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#see-if-reading-improves-in-january). See what the principal keeps and when the Board will hear more.
 
+[Follow the reading example from Board vote to classroom work and back](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#put-the-june-reading-decision-to-work-in-october). See the staff assignments and what the superintendent reports to the Board.
+
+[Try the same steps with science](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#try-the-same-steps-with-science). Write your own handoff and compare it with the filled example and Board update.
+
 [Try the fictional goal tracker](https://github.com/rubelw/dcg_goal_alignment/tree/main/analysis/examples/goal-tracker). Follow a goal from the Board to the classroom and back. **Apply update** runs checks on screen. **Save practice record** makes a file to hand off.
 
 [Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#school-board).
