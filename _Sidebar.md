@@ -7,3 +7,4 @@
 - [Teachers](Teachers)
 - [Goal Records](Goal-Records)
 - [First Handoff](First-Handoff)
+- [Rules and Guidance](Rules-and-Guidance)

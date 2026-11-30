@@ -11,6 +11,21 @@
 
 [Set up the record](Goal-Records) · [See the formal review process](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/dcg-board-handbook.md#how-to-review-the-superintendent)
 
+## Worked example · Reading
+
+**Fictional practice · DEMO-READ-01.** All numbers, comments, dates, and Board actions in this example are made up.
+
+| Step | What to bring or do |
+| --- | --- |
+| Bring the evidence | Bring the prior goal and its meeting record, the spring practice report showing **225 of 300 (75%)**, and a note that families asked for reading help during the school day. The School Improvement Advisory Committee’s example recommendation, DEMO-SIAC-01, asks staff to report who could take part. |
+| Agree on the district result | Ask, “Are we counting all third graders or only those tested?” In this example, the measure is tested third graders who meet the shared reading standard. The Board’s practice decision sets **82% by June 16, 2028**, with a **79% January check**. The secretary links the fictional September 17 meeting, item 4, where the vote was 7–0. |
+| Agree on the superintendent’s part | Ask the superintendent to protect school-day reading help and bring comparable district results and group participation. Together, confirm the review form, written criteria, professional growth plan, and relevant Iowa Standards for School Leaders before the review. No actual form or individual rating is part of this example. |
+| Check and follow through | In January, the scorecard shows **231 of 300 (77%)**. Ask what staff will change and when they’ll check again. Staff move word-sound practice to the first support block and check on March 3. In June, **249 of 300 (83%)** meet the goal. In the fictional June 23 meeting, item 5, the Board votes 7–0 to keep the practice and ask for a September report on access by school. |
+
+**Pass on:** Goal ID DEMO-READ-01, the fictional September decision, the 82% June target, the January check date and measure, and the request to report participation. See the [superintendent’s example](Superintendent#worked-example--reading).
+
+[Check Iowa law, IASB guidance, and archived DCG policies](Rules-and-Guidance).
+
 [Canonical guide in the project repository](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board.md)
 
 [Official district School Board page](https://dcgschools.com/school-board/)

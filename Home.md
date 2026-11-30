@@ -13,6 +13,8 @@ This is a community planning guide. Confirm the district's goals, forms, and dat
 | Principal | Superintendent brief, school results, and staff assignments | A school goal, teacher supports, and check dates. [Principal steps](Principals) |
 | Teacher | School goal, teaching assignment, and a starting result | One goal that fits the class, with a target, support, and dates. [Teacher steps](Teachers) |
 
+Each role page includes a worked reading example. Follow the same goal and see what to bring, what to do, and what to pass on.
+
 ## Set up the year once
 
 Use the [setup sheet and goal record](Goal-Records). The Board secretary, superintendent, district data lead, and designated evaluators each check their part. If a fact is missing, name who will find it and by when. Drafting can continue while a fact is checked. Use the confirmed record before approving a goal or using it in an evaluation.
@@ -29,6 +31,8 @@ Use the [monthly meeting calendar](https://github.com/rubelw/dcg_goal_alignment/
 ## Try it with one goal
 
 Use the [first handoff walkthrough](First-Handoff) with a superintendent, principal, and teacher. It shows where a public starting number can help and where local records are needed. For more examples, [find goals by school and assignment](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/districtwide-goal-alignment/README.md).
+
+[Check Iowa law, IASB guidance, and archived DCG policies](Rules-and-Guidance).
 
 [Canonical guide in the project repository](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/README.md)
 
