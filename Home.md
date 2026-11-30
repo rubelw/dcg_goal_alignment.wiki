@@ -4,6 +4,8 @@
 
 [See which district staff help with school goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/district-staff-roles.md) · [Follow the fictional staff handoffs](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/prompt-walkthroughs.md#reading--district-staff-handoffs)
 
+[Practice a reading goal handoff on your own](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/solo-reading-practice.md). Use the fictional case in guided or demo mode.
+
 [Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#what-do-you-need-to-do). [Board secretary](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#board-secretary) and [district staff](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#district-staff) prompts are also available.
 
 **[Try one goal from start to finish](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/one-goal-tutorial.md).** Follow the fictional September reading case. [Compare your work with the filled reading and science forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/tutorial-practice-records.md).
