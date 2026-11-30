@@ -2,6 +2,8 @@
 
 **Independent example for practice.** The district provides official goals, forms, and decisions.
 
+[See the fictional 2051 vision and annual goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md#what-each-role-does-in-202728).
+
 **Your job:** Turn the district goal into a school goal. Give teachers time and tools to help reach it.
 
 ## What to do

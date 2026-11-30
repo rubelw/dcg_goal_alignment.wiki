@@ -23,6 +23,10 @@ Find an Iowa rule or skill, show where students learn it, then check the work an
 
 [Subjects and Iowa sources](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/README.md) · [October Board report](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/districtwide-curriculum-review-example.md#filled-board-summary) · [Blank review form](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/templates.md#districtwide-curriculum-review-board-summary)
 
+## Start with the fictional 2051 vision
+
+See what the Board wants for learning, student support, careers, technology and AI, staff, families, money, and school operations. Then see the annual goals for the Board, superintendent, principals and teachers. [Read the vision and annual goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md).
+
 ## Follow one fictional goal
 
 **Fictional goal chain for 2027–28.** [See how goals fit in every subject](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/goals-by-subject.md).

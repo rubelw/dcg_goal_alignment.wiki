@@ -2,6 +2,8 @@
 
 **Independent example for practice.** The district provides official goals, forms, and decisions.
 
+[See the fictional 2051 vision and annual goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md#what-the-board-wants-by-2051).
+
 **Your job:** Pick the result the district should work toward. Ask the superintendent to show what changed.
 
 ## What to do
