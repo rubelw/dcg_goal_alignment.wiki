@@ -16,6 +16,10 @@
 
 [Close the fictional September access follow-up](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#close-the-september-access-follow-up). Check the evidence and see what staff will bring back next.
 
+[Check fictional reading access in October](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#check-reading-access-again-in-october). See what helped and who will check the last barrier.
+
+[Finish the fictional access check in November](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#finish-the-reading-access-check-in-november). See the final evidence and the Board update.
+
 [Try the fictional goal tracker](https://github.com/rubelw/dcg_goal_alignment/tree/main/analysis/examples/goal-tracker). Follow a goal from the Board to the classroom and back. **Apply update** runs checks on screen. **Save practice record** makes a file to hand off.
 
 [Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#school-board).
