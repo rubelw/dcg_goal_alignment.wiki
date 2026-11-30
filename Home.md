@@ -2,6 +2,13 @@
 
 **Independent community guide. This project has no affiliation with Dallas Center–Grimes Community School District.** Practice records are fictional. Use GitHub Issues for feedback on this guide.
 
+## Start with your own district
+
+Pick one goal. Write who does the work and when the Board will hear back.
+
+- [Copy the blank worksheet](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/district-starter-worksheet.md). Copy, adapt, and share it with credit under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [See the filled Meadow Creek example](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/district-starter-worksheet-example.md). Follow a fictional attendance goal from the Board to the teacher and back.
+
 [Pick annual priorities and pass them on](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md#pick-annual-priorities-and-pass-them-on). See what changes for the Board, staff, and teachers.
 
 ## Pick a practice example
