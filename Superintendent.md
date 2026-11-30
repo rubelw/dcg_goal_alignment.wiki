@@ -29,3 +29,5 @@
 ## Map what students learn
 
 **Fictional practice example.** Bring school results and access counts. Say what staff will fix and what help they need. Send the task list to staff and share group results with the Board. [Filled Board report](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/districtwide-curriculum-review-example.md#filled-board-summary)
+
+[See the fictional Board, superintendent, principal, and teacher goals for every subject](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/goals-by-subject.md).
