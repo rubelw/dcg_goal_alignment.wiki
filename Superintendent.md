@@ -4,6 +4,8 @@
 
 [Start the science practice](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#try-the-same-steps-with-science). Turn the target and fall count into staff assignments. Copy the handoff form before opening the filled records.
 
+[Find a missing science count](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#find-a-missing-science-count). Practice checking a report before sharing it with the Board.
+
 [See the fictional 2051 vision and annual goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md#what-each-role-does-in-202728).
 
 **Your job:** Turn the Board’s goal into work schools can do. Give schools support and show the Board what changed.
