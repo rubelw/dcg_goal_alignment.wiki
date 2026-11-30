@@ -14,6 +14,8 @@
 
 [Record a fictional Board decision and send work back to staff](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#record-a-decision-and-send-work-back-to-staff). Use the meeting record to confirm the vote and the follow-up.
 
+[Follow the fictional reading example from September to February](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#follow-the-reading-example-from-september-to-february). See how staff open, check, and close the work.
+
 [Close the fictional September access follow-up](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#close-the-september-access-follow-up). Check the evidence and see what staff will bring back next.
 
 [Check fictional reading access in October](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#check-reading-access-again-in-october). See what helped and who will check the last barrier.
