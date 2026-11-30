@@ -6,6 +6,8 @@
 
 **Your job:** Turn the Board’s goal into work schools can do. Give schools support and show the Board what changed.
 
+[See which district staff help with school goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/district-staff-roles.md) · [Follow the fictional staff handoffs](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/prompt-walkthroughs.md#reading--district-staff-handoffs)
+
 [Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#superintendent).
 
 ## What to do
