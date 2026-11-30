@@ -4,7 +4,7 @@
 
 [See which district staff help with school goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/district-staff-roles.md) · [Follow the fictional staff handoffs](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/prompt-walkthroughs.md#reading--district-staff-handoffs)
 
-[Practice a reading goal handoff on your own](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/solo-reading-practice.md). Use the fictional case in guided or demo mode.
+**Practice on your own.** [Review a missed reading goal](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/solo-reading-practice.md) · [Find a missing science starting number](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/solo-science-practice.md). Both cases are fictional and have guided and demo modes.
 
 [Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#what-do-you-need-to-do). [Board secretary](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#board-secretary) and [district staff](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#district-staff) prompts are also available.
 
