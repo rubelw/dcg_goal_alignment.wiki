@@ -20,6 +20,10 @@
 
 [Finish the fictional access check in November](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#finish-the-reading-access-check-in-november). See the final evidence and the Board update.
 
+[Check reading after access improves](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#check-reading-after-access-improves). See what teachers change after the December check falls short.
+
+[See if reading improves in January](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#see-if-reading-improves-in-january). See what the principal keeps and when the Board will hear more.
+
 [Try the fictional goal tracker](https://github.com/rubelw/dcg_goal_alignment/tree/main/analysis/examples/goal-tracker). Follow a goal from the Board to the classroom and back. **Apply update** runs checks on screen. **Save practice record** makes a file to hand off.
 
 [Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#school-board).
