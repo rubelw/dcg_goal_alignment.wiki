@@ -6,6 +6,8 @@
 
 **Your job:** Pick one skill that fits your school goal. Teach it. Check how students do.
 
+[Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#teacher).
+
 ## What to do
 
 1. **Bring two things:** Your school goal and one class result that shows how students do now. If you need a starting check, ask the principal for one.

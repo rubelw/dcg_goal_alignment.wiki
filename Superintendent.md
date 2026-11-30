@@ -6,6 +6,8 @@
 
 **Your job:** Turn the Board’s goal into work schools can do. Give schools support and show the Board what changed.
 
+[Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#superintendent).
+
 ## What to do
 
 1. **Bring two things:** The Board’s recorded goal or draft and the district’s starting result. If the goal is still a draft, say so.

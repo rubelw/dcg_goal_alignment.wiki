@@ -2,6 +2,8 @@
 
 **Independent example for practice. Official district documents and decisions are available from the district.**
 
+[Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#what-do-you-need-to-do). [Board secretary](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#board-secretary) and [district staff](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#district-staff) prompts are also available.
+
 **[Try one goal from start to finish](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/one-goal-tutorial.md).** Follow the fictional September reading case. [Compare your work with the filled reading and science forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/tutorial-practice-records.md).
 
 Pick your role. Bring one goal to your first meeting. Leave with a plan that says who will help, what to check, and when to check again.

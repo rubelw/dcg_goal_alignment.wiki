@@ -6,6 +6,8 @@
 
 **Your job:** Pick the result the district should work toward. Ask the superintendent to show what changed.
 
+[Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#school-board).
+
 ## What to do
 
 1. **Bring three things:** The last goal and its minutes, the latest district results, and advice from families, staff, and the School Improvement Advisory Committee.

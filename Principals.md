@@ -6,6 +6,8 @@
 
 **Your job:** Turn the district goal into a school goal. Give teachers time and tools to help reach it.
 
+[Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#principal).
+
 ## What to do
 
 1. **Bring two things:** The superintendent’s goal brief and your school’s starting result. Check who was counted and how.
