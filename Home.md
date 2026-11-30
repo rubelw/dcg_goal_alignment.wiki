@@ -15,6 +15,14 @@ This is a community planning guide. Confirm the district's goals, forms, and dat
 
 Each role page includes a worked reading example. Follow the same goal and see what to bring, what to do, and what to pass on.
 
+## Map what students learn
+
+[School Board](School-Board) · [Superintendent](Superintendent) · [Principals](Principals) · [Teachers](Teachers)
+
+Find an Iowa rule or skill, show where students learn it, then check the work and decide what to fix. The school records and results in this example are fictional.
+
+[Subjects and Iowa sources](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/README.md) · [October Board report](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/districtwide-curriculum-review-example.md#filled-board-summary) · [Blank review form](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/templates.md#districtwide-curriculum-review-board-summary)
+
 ## Set up the year once
 
 Use the [setup sheet and goal record](Goal-Records). The Board secretary, superintendent, district data lead, and designated evaluators each check their part. If a fact is missing, name who will find it and by when. Drafting can continue while a fact is checked. Use the confirmed record before approving a goal or using it in an evaluation.

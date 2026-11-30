@@ -28,3 +28,7 @@
 [Canonical guide in the project repository](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/teacher.md)
 
 [Official district School Board page](https://dcgschools.com/school-board/)
+
+## Map what students learn
+
+**Fictional practice example.** Bring a lesson, a task and the rule you use to score it. Send the principal group counts and what you will teach next. [Filled classroom form](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/middle-school-computer-science-gap-example.md#the-completed-one-page-form) · [Blank classroom form](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/templates.md#program-rule-and-learning-check)

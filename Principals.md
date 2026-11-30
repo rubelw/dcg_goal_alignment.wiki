@@ -26,3 +26,7 @@
 [Canonical guide in the project repository](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/principal.md)
 
 [Official district School Board page](https://dcgschools.com/school-board/)
+
+## Map what students learn
+
+**Fictional practice example.** Bring a schedule, a skill and the task used to check it. Give teachers time to help students. Send the superintendent group counts and the next check date. [Sample results and handoff](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/districtwide-curriculum-review-example.md#october-19-2029-board-follow-up)

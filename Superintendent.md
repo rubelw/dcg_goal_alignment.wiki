@@ -25,3 +25,7 @@
 [Canonical guide in the project repository](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/superintendent.md)
 
 [Official district School Board page](https://dcgschools.com/school-board/)
+
+## Map what students learn
+
+**Fictional practice example.** Bring school results and access counts. Say what staff will fix and what help they need. Send the task list to staff and share group results with the Board. [Filled Board report](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/districtwide-curriculum-review-example.md#filled-board-summary)

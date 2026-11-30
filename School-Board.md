@@ -41,3 +41,7 @@
 [See filled goals across Iowa’s core and other required subjects](Board-Goal-Examples) · [Follow the singleton French teacher example](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/districtwide-goal-alignment/high-school-singleton-goals.md#worked-review-for-a-singleton-french-teacher)
 
 [Canonical guide in the project repository](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board.md)
+
+## Map what students learn
+
+**Fictional practice example.** Bring the group report. Ask what still needs help and when staff will report back. Save that request and date in the minutes. [Sample report and minutes](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/districtwide-curriculum-review-example.md#superintendent-report-and-sample-minutes)
