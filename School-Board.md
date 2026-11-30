@@ -93,3 +93,5 @@
 **Fictional practice example.** Bring the group report. Ask what still needs help and when staff will report back. Save that request and date in the minutes. [Sample report and minutes](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/districtwide-curriculum-review-example.md#superintendent-report-and-sample-minutes)
 
 [See the fictional Board, superintendent, principal, and teacher goals for every subject](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/goals-by-subject.md).
+
+[Copy the staff planning sheet](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#why-this-plan-and-how-will-we-know) · [See the fictional science makeup example and Board update](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#filled-staff-sheet-for-science-makeup-time)

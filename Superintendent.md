@@ -49,3 +49,5 @@
 **Fictional practice example.** Bring school results and access counts. Say what staff will fix and what help they need. Send the task list to staff and share group results with the Board. [Filled Board report](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/districtwide-curriculum-review-example.md#filled-board-summary)
 
 [See the fictional Board, superintendent, principal, and teacher goals for every subject](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/goals-by-subject.md).
+
+[Copy the staff planning sheet](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#why-this-plan-and-how-will-we-know) · [See the fictional science makeup example and Board update](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#filled-staff-sheet-for-science-makeup-time)
