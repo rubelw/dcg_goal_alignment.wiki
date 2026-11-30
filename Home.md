@@ -6,7 +6,7 @@
 
 **[Quick start with Codex or Gemini](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/quick-start-no-git.md).** Try a school goal without Git.
 
-[Copy Board packet forms and see filled examples](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md).
+[See the one-page Board scorecard and copy packet forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md).
 
 **[Try this with your own district](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/try-your-own-district.md).** Start with blank forms and build a plan for a fictional district.
 
