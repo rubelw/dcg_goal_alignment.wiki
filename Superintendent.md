@@ -6,6 +6,8 @@
 
 [Find a missing science count](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#find-a-missing-science-count). Practice checking a report before sharing it with the Board.
 
+[Check progress when students move](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#check-progress-when-students-move). Use the blank progress report to show the spring result, the same-student check, and who joined or left.
+
 [Compare levy options and record the vote](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#compare-levy-options-and-record-the-vote). Follow the fictional April decision and see what Finance brought back in November.
 
 [Close the April finance assignment](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#close-the-april-finance-assignment). See how to record the report and keep the prior votes in the tracker.
