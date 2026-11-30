@@ -14,6 +14,8 @@
 
 [Record a fictional Board decision and send work back to staff](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#record-a-decision-and-send-work-back-to-staff). Use the meeting record to confirm the vote and the follow-up.
 
+[Close the fictional September access follow-up](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#close-the-september-access-follow-up). Check the evidence and see what staff will bring back next.
+
 [Try the fictional goal tracker](https://github.com/rubelw/dcg_goal_alignment/tree/main/analysis/examples/goal-tracker). Follow a goal from the Board to the classroom and back. **Apply update** runs checks on screen. **Save practice record** makes a file to hand off.
 
 [Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#school-board).
