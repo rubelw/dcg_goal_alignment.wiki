@@ -6,6 +6,8 @@
 
 **[Quick start with Codex or Gemini](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/quick-start-no-git.md).** Try a school goal without Git.
 
+[Copy Board packet forms and see filled examples](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md).
+
 **[Try this with your own district](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/try-your-own-district.md).** Start with blank forms and build a plan for a fictional district.
 
 **Practice on your own.** [Review a missed reading goal](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/solo-reading-practice.md) · [Find a missing science starting number](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/solo-science-practice.md) · [Check access to career courses and placements](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/solo-career-access-practice.md). All three cases are fictional and have guided and demo modes.
