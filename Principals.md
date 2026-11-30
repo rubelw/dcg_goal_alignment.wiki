@@ -6,7 +6,7 @@
 
 **Your job:** Turn the district goal into a school goal. Give teachers time and tools to help reach it.
 
-**Practice on your own.** [Review a missed reading goal](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/solo-reading-practice.md) · [Find a missing science starting number](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/solo-science-practice.md). Both cases are fictional and have guided and demo modes.
+**Practice on your own.** [Review a missed reading goal](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/solo-reading-practice.md) · [Find a missing science starting number](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/solo-science-practice.md) · [Check access to career courses and placements](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/solo-career-access-practice.md). All three cases are fictional and have guided and demo modes.
 
 [Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#principal).
 
