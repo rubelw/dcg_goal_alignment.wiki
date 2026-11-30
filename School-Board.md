@@ -6,6 +6,8 @@
 
 **Your job:** Pick the result the district should work toward. Ask the superintendent to show what changed.
 
+[Try the fictional goal tracker](https://github.com/rubelw/dcg_goal_alignment/tree/main/analysis/examples/goal-tracker). Follow a goal from the Board to the classroom and back.
+
 [Copy a Codex prompt for your job](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md#school-board).
 
 [See the one-page Board scorecard and copy packet forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md).
