@@ -4,6 +4,8 @@
 
 [Pick annual priorities and pass them on](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md#pick-annual-priorities-and-pass-them-on). See what changes for the Board, staff, and teachers.
 
+[Try the 20-minute priority workshop](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md#choose-priorities-when-staff-time-is-tight). Copy the blank worksheet, choose what to protect, and compare your work with the fictional example.
+
 [Start the science practice](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#try-the-same-steps-with-science). Write one question about learning and one about the students who missed the task. Copy the handoff form before opening the filled records.
 
 [Find a missing science count](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#find-a-missing-science-count). Practice checking a report before sharing it with the Board.
