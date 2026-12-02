@@ -1,5 +1,7 @@
 # School Board · Pick a goal and check progress
 
+[Open the role guide](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/school-board.md)
+
 **Independent community guide. This project has no affiliation with Dallas Center–Grimes Community School District.** Practice records are fictional. Use GitHub Issues for feedback on this guide.
 
 [Pick annual priorities and pass them on](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md#pick-annual-priorities-and-pass-them-on). See what changes for the Board, staff, and teachers.

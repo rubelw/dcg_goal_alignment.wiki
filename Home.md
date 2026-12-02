@@ -1,5 +1,9 @@
 # Set your 2027–28 school goals
 
+[School Board](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/school-board.md) · [Superintendent](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/superintendent.md) · [District staff](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/district-staff.md) · [Principals](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/principals.md) · [Teachers](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/teachers.md)
+
+[Pick a month](https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/README.md) · [Copy a form](https://github.com/rubelw/dcg_goal_alignment/blob/main/forms/README.md) · [Follow a completed goal](https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/README.md) · [Find a rule or number](https://github.com/rubelw/dcg_goal_alignment/blob/main/reference/README.md)
+
 **Independent community guide. This project has no affiliation with Dallas Center–Grimes Community School District.** Practice records are fictional. Use GitHub Issues for feedback on this guide.
 
 ## Start with your own district
