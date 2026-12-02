@@ -6,6 +6,8 @@
 
 [Board secretary · Follow the six steps](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-secretary.md) · [Filled reading records](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-secretary-rehearsal.md)
 
+[Try one Board review](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/superintendent-oversight-packet-example.md#try-one-board-review). Practice with the June and October 2037 fictional packets and copy the blank forms.
+
 [Pick annual priorities and pass them on](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md#pick-annual-priorities-and-pass-them-on). See what changes for the Board, staff, and teachers.
 
 [Try the 20-minute priority workshop](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md#choose-priorities-when-staff-time-is-tight). Copy the blank worksheet, choose what to protect, and compare your work with the fictional example.
