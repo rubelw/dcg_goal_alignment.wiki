@@ -8,6 +8,8 @@
 
 **Independent community guide. This project has no affiliation with Dallas Center–Grimes Community School District.** Practice records are fictional. Use GitHub Issues for feedback on this guide.
 
+[Board secretary · Follow the six steps](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-secretary.md) · [Filled reading records](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-secretary-rehearsal.md)
+
 ## Start with your own district
 
 Pick one goal. Write who does the work and when the Board will hear back.
