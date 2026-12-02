@@ -48,3 +48,7 @@
 **Fictional practice example.** Bring a schedule, a skill and the task used to check it. Give teachers time to help students. Send the superintendent group counts and the next check date. [Sample results and handoff](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/districtwide-curriculum-review-example.md#october-19-2029-board-follow-up)
 
 [See the fictional Board, superintendent, principal, and teacher goals for every subject](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/goals-by-subject.md).
+
+## 2026–27 draft goals and practice
+
+[See how the draft goals fit](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/2026-27-dcg-goal-map.md). The final plans and Board action still need confirmation. [Open the worked examples](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#copy-a-teacher-team-meeting-note).

@@ -95,3 +95,7 @@ Use the [first handoff walkthrough](First-Handoff) with a superintendent, princi
 [Canonical guide in the project repository](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/README.md)
 
 [Official district School Board page](https://dcgschools.com/school-board/)
+
+## 2026–27 draft goals and practice
+
+[See how the draft goals fit](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/2026-27-dcg-goal-map.md). The final plans and Board action still need confirmation. [Open the worked examples](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/2026-27-dcg-goal-map.md).

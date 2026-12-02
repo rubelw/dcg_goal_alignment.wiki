@@ -46,3 +46,7 @@
 **Fictional practice example.** Bring a lesson, a task and the rule you use to score it. Send the principal group counts and what you will teach next. [Filled classroom form](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/middle-school-computer-science-gap-example.md#the-completed-one-page-form) · [Blank classroom form](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/templates.md#program-rule-and-learning-check)
 
 [See the fictional Board, superintendent, principal, and teacher goals for every subject](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/goals-by-subject.md).
+
+## 2026–27 draft goals and practice
+
+[See how the draft goals fit](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/2026-27-dcg-goal-map.md). The final plans and Board action still need confirmation. [Open the worked examples](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/districtwide-goal-alignment/high-school-singleton-goals.md#try-a-unit-learning-check).
