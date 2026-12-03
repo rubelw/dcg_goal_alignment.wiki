@@ -1,5 +1,7 @@
 # Principal · Make one school plan
 
+[From Board goals to classroom practice](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-to-classroom-practice.md). Follow a reading goal, a short class check, and the report back.
+
 [Open the role guide](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/principals.md)
 
 **Independent community guide. This project has no affiliation with Dallas Center–Grimes Community School District.** Practice records are fictional. Use GitHub Issues for feedback on this guide.

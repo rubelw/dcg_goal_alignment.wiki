@@ -1,5 +1,7 @@
 # Set your 2027–28 school goals
 
+[From Board goals to classroom practice](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-to-classroom-practice.md). Follow a reading goal, a short class check, and the report back.
+
 [Start with DEMO-READ-01 · 2027–28](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/one-goal-tutorial.md) · [Families and community](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/community.md) · [Continue into 2028–29](https://rubelw.github.io/dcg_goal_alignment/reading-example/)
 
 [School Board](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/school-board.md) · [Superintendent](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/superintendent.md) · [District staff](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/district-staff.md) · [Principals](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/principals.md) · [Teachers](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/teachers.md)
