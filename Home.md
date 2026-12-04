@@ -39,7 +39,7 @@ Pick one goal. Write who does the work and when the Board will hear back.
 
 [See which district staff help with school goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/district-staff-roles.md) · [Follow the fictional staff handoffs](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/prompt-walkthroughs.md#reading--district-staff-handoffs)
 
-**[See the one-page Board scorecard and copy packet forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md).
+[See the one-page Board scorecard and copy packet forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md).
 
 **[Try this with your own district](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/try-your-own-district.md).** Start with blank forms and build a plan for a fictional district.
 
