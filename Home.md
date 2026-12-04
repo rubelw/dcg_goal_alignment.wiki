@@ -1,5 +1,15 @@
 # Set your 2027–28 school goals
 
+## Start with Codex or Gemini
+
+Use the same fictional reading goal in either tool.
+
+- **Codex.** Download and unzip the playbook. Open the folder as a local Codex project and start a chat there. [Follow the Codex setup steps and copy the first prompt](https://github.com/rubelw/dcg_goal_alignment/blob/main/README.md#get-the-playbook-and-open-it-in-codex).
+- **Gemini.** Open a chat and attach or paste the one-goal tutorial. [Follow the Gemini setup steps and copy the first prompt](https://github.com/rubelw/dcg_goal_alignment/blob/main/README.md#open-the-playbook-in-gemini).
+
+[Open the one-goal tutorial](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/one-goal-tutorial.md). Both links above lead to the prompts in the main README.
+
+
 [From Board goals to classroom practice](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-to-classroom-practice.md). Follow a reading goal, a short class check, and the report back.
 
 [Start with DEMO-READ-01 · 2027–28](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/one-goal-tutorial.md) · [Families and community](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/community.md) · [Continue into 2028–29](https://rubelw.github.io/dcg_goal_alignment/reading-example/)
@@ -29,9 +39,7 @@ Pick one goal. Write who does the work and when the Board will hear back.
 
 [See which district staff help with school goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/district-staff-roles.md) · [Follow the fictional staff handoffs](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/prompt-walkthroughs.md#reading--district-staff-handoffs)
 
-**[Quick start with Codex or Gemini](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/quick-start-no-git.md).** Try a school goal without Git.
-
-[See the one-page Board scorecard and copy packet forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md).
+**[See the one-page Board scorecard and copy packet forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md).
 
 **[Try this with your own district](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/try-your-own-district.md).** Start with blank forms and build a plan for a fictional district.
 
