@@ -4,6 +4,8 @@
 
 Keep working copies in district-approved storage. Public versions use group results and approved decisions.
 
+[Copy the current Board packet forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#blank-forms-to-copy) · [Report student group results](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#3-progress-report) · [Practice a partial return](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#march-3-partial-evidence-rehearsal).
+
 ## One setup sheet
 
 | Check before use | Who confirms | When | Status and source |

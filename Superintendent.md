@@ -40,6 +40,8 @@
 
 **Report back:** January was 231 of 300 (77%). Staff moved word-sound practice earlier. June was 249 of 300 (83%). Following the fictional June vote, ask Teaching and Learning for a school-by-school access report by September 15.
 
+[Use the progress form](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#3-progress-report) to report help delivered, access, learning, and any group results that are missing or withheld. [Try the March 3 handoff](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#march-3-partial-evidence-rehearsal).
+
 [Copy the brief](Goal-Records) · [See the principal’s next step](Principals#worked-example--reading) · [Check Iowa and district review rules](Rules-and-Guidance)
 
 [Canonical guide in the project repository](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/superintendent.md)
@@ -54,6 +56,8 @@
 
 [Copy the staff planning sheet](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#why-this-plan-and-how-will-we-know) · [See the fictional science makeup example and Board update](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#filled-staff-sheet-for-science-makeup-time)
 
-## 2026–27 draft goals and practice
+## Follow DCG public records
 
-[See how the draft goals fit](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/2026-27-dcg-goal-map.md). The final plans and Board action still need confirmation. [Open the worked examples](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#practice-the-readiness-check).
+The Board approved three superintendent goals on November 23, 2026. Some supporting plan decisions and progress results still need evidence. [Approved superintendent goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/goals-and-progress.md) · [Open follow-ups](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md).
+
+[Open the fictional practice examples](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md#practice-the-readiness-check).

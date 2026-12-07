@@ -56,6 +56,12 @@
 
 [See the one-page Board scorecard and copy packet forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md).
 
+## Before and during a goal review
+
+Prepare your own questions. Use the district’s approved process for sending them and for Board discussion and decisions. [AI meeting safeguard](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-meeting-with-codex.md#prepare-questions-on-your-own) · [Publish public Board work on GitHub](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/board-github-publishing.md).
+
+[Use the four Board checks](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#four-checks-for-a-goal-review) to connect goal evidence to feedback, ask about budget and staff time, look at student group results, and take two minutes to check the Board’s follow-through.
+
 ## What to do
 
 1. **Bring three things:** The last goal and its minutes, the latest district results, and advice from families, staff, and the School Improvement Advisory Committee.
@@ -71,6 +77,8 @@
 - **Bring:** 225 of 300 tested third graders (75%) meet the reading standard. Families ask for help during school. The committee asks staff to report who can take part.
 - **Decide:** Set 82% by June 16, 2028 and a 79% check on January 21. The fictional September 17 minutes, item 4, show a 7–0 vote.
 - **Check:** January is 77%. Ask what staff will change and check again. June is 83%. In the fictional June 23 minutes, item 5, the Board votes 7–0 to keep the practice and request a September report on access.
+
+**Continue to March 3.** The fictional result rises to 237 of 300. The June target stays 246 of 300. Access and group evidence are still due. [Read the Board decision, secretary’s read-back, and proposed April 14 follow-up](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#march-3-partial-evidence-rehearsal).
 
 [Copy the goal record](Goal-Records) · [See the superintendent’s next step](Superintendent#worked-example--reading) · [Check Iowa and district review rules](Rules-and-Guidance)
 
@@ -102,6 +110,8 @@
 
 [Copy the staff planning sheet](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#why-this-plan-and-how-will-we-know) · [See the fictional science makeup example and Board update](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#filled-staff-sheet-for-science-makeup-time)
 
-## 2026–27 draft goals and practice
+## Follow DCG public records
 
-[See how the draft goals fit](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/2026-27-dcg-goal-map.md). The final plans and Board action still need confirmation. [Open the worked examples](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#filled-teacher-team-note).
+The Board approved three superintendent goals on November 23, 2026. Some supporting plan decisions and progress results still need evidence. [Approved superintendent goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/goals-and-progress.md) · [Open follow-ups](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md).
+
+[Open the fictional practice examples](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#filled-teacher-team-note).

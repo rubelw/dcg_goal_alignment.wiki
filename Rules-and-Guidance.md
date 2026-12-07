@@ -2,6 +2,8 @@
 
 **Independent example for practice. Official district documents and decisions are available from the district.** Sources checked November 30, 2026. Check the law, current DCG policy, and district forms again before using this for 2027–28.
 
+[Open-meetings safeguard for AI use](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-meeting-with-codex.md#prepare-questions-on-your-own) · [GitHub publishing and records](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/board-github-publishing.md#before-giving-anyone-access).
+
 ## Iowa law
 
 | Topic | What it means for the guide |

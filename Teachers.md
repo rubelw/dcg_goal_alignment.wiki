@@ -51,6 +51,8 @@
 
 [See the fictional Board, superintendent, principal, and teacher goals for every subject](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/goals-by-subject.md).
 
-## 2026–27 draft goals and practice
+## Follow DCG public records
 
-[See how the draft goals fit](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/2026-27-dcg-goal-map.md). The final plans and Board action still need confirmation. [Open the worked examples](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/districtwide-goal-alignment/high-school-singleton-goals.md#try-a-unit-learning-check).
+The Board approved three superintendent goals on November 23, 2026. Some supporting plan decisions and progress results still need evidence. [Approved superintendent goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/goals-and-progress.md) · [Open follow-ups](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md).
+
+[Open the fictional practice examples](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/districtwide-goal-alignment/high-school-singleton-goals.md#try-a-unit-learning-check).

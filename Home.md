@@ -1,4 +1,11 @@
-# Set your 2027–28 school goals
+# School Board goal-setting playbook
+
+**Independent community guide.** This project has no affiliation with Dallas Center–Grimes Community School District. Practice records are fictional.
+
+- **[Use the playbook in any district](https://github.com/rubelw/dcg_goal_alignment/blob/main/README.md#use-the-playbook-in-any-district).** Copy blank forms or try the fictional reading example.
+- **[Follow DCG](#follow-dcg-public-records).** Find the 2026–27 goals the Board approved and the evidence still due.
+
+[Start with the January reading miss](School-Board#worked-example--reading). Then [try the March 3 partial-evidence rehearsal](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#march-3-partial-evidence-rehearsal) and check the proposed April 14 handoff.
 
 ## Start with Codex or Gemini
 
@@ -26,7 +33,7 @@ Use the same fictional reading goal in either tool.
 
 Pick one goal. Write who does the work and when the Board will hear back.
 
-- [Copy the blank worksheet](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/district-starter-worksheet.md). Copy, adapt, and share it with credit under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Copy the blank worksheet](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/district-starter-worksheet.md). See the [repository license](https://github.com/rubelw/dcg_goal_alignment/blob/main/LICENSE) for reuse terms.
 - [See the filled Meadow Creek example](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/district-starter-worksheet-example.md). Follow a fictional attendance goal from the Board to the teacher and back.
 
 [Pick annual priorities and pass them on](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/vision-and-annual-goals.md#pick-annual-priorities-and-pass-them-on). See what changes for the Board, staff, and teachers.
@@ -114,6 +121,9 @@ Use the [first handoff walkthrough](First-Handoff) with a superintendent, princi
 
 [Official district School Board page](https://dcgschools.com/school-board/)
 
-## 2026–27 draft goals and practice
 
-[See how the draft goals fit](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/2026-27-dcg-goal-map.md). The final plans and Board action still need confirmation. [Open the worked examples](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/2026-27-dcg-goal-map.md).
+## Follow DCG public records
+
+The Board approved three superintendent goals on November 23, 2026. Some supporting plan decisions and progress results still need evidence. [Approved superintendent goals](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/goals-and-progress.md) · [Open follow-ups](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md).
+
+[Start with the current DCG goals and progress](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/README.md) for public packets, proposed agenda items, and who reports next.
