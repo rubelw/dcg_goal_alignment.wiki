@@ -5,7 +5,7 @@
 - **[Use the playbook in any district](https://github.com/rubelw/dcg_goal_alignment/blob/main/README.md#use-the-playbook-in-any-district).** Copy blank forms or try the fictional reading example.
 - **[Follow DCG](#follow-dcg-public-records).** Find the 2026–27 goals the Board approved and the evidence still due.
 
-[Start with the January reading miss](School-Board#worked-example--reading). Then [try the March 3 partial-evidence rehearsal](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#march-3-partial-evidence-rehearsal) and check the proposed April 14 handoff.
+[Start with the January reading miss](School-Board#worked-example--reading). Then [try the March 3 partial-evidence rehearsal](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#march-3-partial-evidence-rehearsal) and [continue to the fictional April 14 follow-up](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#april-14-follow-up).
 
 ## Start with Codex or Gemini
 

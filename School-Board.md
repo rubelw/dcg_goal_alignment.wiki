@@ -78,7 +78,9 @@ Prepare your own questions. Use the district’s approved process for sending th
 - **Decide:** Set 82% by June 16, 2028 and a 79% check on January 21. The fictional September 17 minutes, item 4, show a 7–0 vote.
 - **Check:** January is 77%. Ask what staff will change and check again. June is 83%. In the fictional June 23 minutes, item 5, the Board votes 7–0 to keep the practice and request a September report on access.
 
-**Continue to March 3.** The fictional result rises to 237 of 300. The June target stays 246 of 300. Access and group evidence are still due. [Read the Board decision, secretary’s read-back, and proposed April 14 follow-up](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#march-3-partial-evidence-rehearsal).
+**Continue to March 3.** The fictional result rises to 237 of 300. The June target stays 246 of 300. Access and group evidence are still due. [Read the March Board decision, secretary’s read-back, and proposed April 14 handoff](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#march-3-partial-evidence-rehearsal).
+
+[Try the fictional April 14 follow-up](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#april-14-follow-up). The secretary closes the schedule check and district access count and carries barriers and group results into the June review.
 
 [Copy the goal record](Goal-Records) · [See the superintendent’s next step](Superintendent#worked-example--reading) · [Check Iowa and district review rules](Rules-and-Guidance)
 
